@@ -5,3 +5,6 @@
 *Test.java
 **/test/
 docs
+
+# Maven 本地仓库缓存（90MB+，不提交；settings.xml 和 maven.config 仍会提交）
+.mvn/repository/
